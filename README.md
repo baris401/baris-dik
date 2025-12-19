@@ -1,0 +1,2 @@
+# baris-dik
+eğitim oyunu
